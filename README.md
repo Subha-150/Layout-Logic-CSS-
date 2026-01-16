@@ -34,4 +34,8 @@ Browser Developer Tools: Used to inspect elements and fine-tune padding/margin v
 ## 🏁 How to Run
 1. Clone or download the repository.
 2. Open index.html in any modern web browser.
+
+
+
+
 #Task2 of web dev internship
